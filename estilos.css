@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Monsieur+La+Doulaise&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    font-family: "Montserrat", sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+#portada h1{
+    font-family: "Cormorant", serif;
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+#portada h2{
+    font-weight: 200;
+}
+
+#portada #textos a{
+    background-color: aquamarine;
+    color: black;
+
+}
+
+#portada{
+    background-image: url(IMG_8589.jpeg);
+    min-height: 100%;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+}
+
+#expe{
+    background-color: rgb(2, 77, 109);
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+}
+
+header{
+    padding: 1em;
+    min-height: 15vh;
+    align-content: center;
+}
+
+#logo{
+    font-family: "Monsieur La Doulaise", cursive;
+    color: white;
+    font-size: 2em;
+    letter-spacing: o.1em;
+}
+
+#textos{
+    min-height: 85vh;
+}
+
+@media all and (min-width:768px){
+    header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #logo{
+        margin: 0;
+    }
+}
+
+@media all and (min-width:1200px){
+    #portada h1{
+        font-size: 8em;
+    }
+}
